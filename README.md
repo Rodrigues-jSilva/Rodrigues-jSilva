@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Rodrigues!
 
-🎓 3º semestre em **Análise e Desenvolvimento de Sistemas**  
+🎓 5º semestre em **Análise e Desenvolvimento de Sistemas**  
 💻 Desenvolvedor **Front-End** e **Full-Stack em formação**  
 🚀 Recentemente certificado pelo **Bootcamp Programador em 7 Dias – Dev Club** (HTML, CSS e JavaScript)  
 
